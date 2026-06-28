@@ -1,0 +1,29 @@
+# ── Secrets / local config (NEVER commit) ─────────────────────────
+backend/config/api_keys.json
+backend/config/model_configs.json
+**/.env
+*.key
+
+# ── Local runtime data (db / uploads / outputs / logs / Hermes state)
+backend/data/
+
+# ── Python ────────────────────────────────────────────────────────
+.venv/
+**/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# ── Node / frontend build ─────────────────────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/logs/
+frontend/tsconfig.tsbuildinfo
+
+# ── Logs ──────────────────────────────────────────────────────────
+*.log
+
+# ── Editor / tooling ──────────────────────────────────────────────
+.idea/
+.claude/
+.DS_Store

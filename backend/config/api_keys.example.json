@@ -1,0 +1,24 @@
+{
+  "_comment": "复制为 api_keys.json 后把各家 Key 填进去（本地明文，已 gitignore）。providers 的键按模型 version_label 匹配：openai / anthropic / deepseek / qwen / zai(GLM) / doubao(豆包) / moonshot(Kimi) / gemini / minimax / xiaomi(MiMo) / openrouter。model_configs.json 里把 api_key 留空即可，会自动从这里取。",
+  "providers": {
+    "openai": "填入你的_OPENAI_API_KEY",
+    "anthropic": "填入你的_ANTHROPIC_API_KEY",
+    "deepseek": "填入你的_DEEPSEEK_API_KEY",
+    "qwen": "填入你的_DASHSCOPE_API_KEY",
+    "zai": "填入你的_ZAI_或_GLM_API_KEY",
+    "doubao": "填入你的_ARK_API_KEY",
+    "moonshot": "填入你的_MOONSHOT_API_KEY",
+    "gemini": "填入你的_GEMINI_API_KEY",
+    "minimax": "填入你的_MINIMAX_API_KEY",
+    "xiaomi": "填入你的_MIMO_API_KEY",
+    "openrouter": "填入你的_OPENROUTER_API_KEY"
+  },
+  "embedding": {
+    "enabled": false,
+    "base_url": "https://api.z.ai/api/paas/v4",
+    "model": "embedding-3",
+    "api_key": "填入你的_EMBEDDING_API_KEY"
+  },
+  "api_auth_token": "",
+  "hermes_sidecar_key": ""
+}
